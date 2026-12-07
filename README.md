@@ -50,8 +50,9 @@ i want to do code every day..
 43. Create a doubly cirdular linear linked list and perform oprations on that.
 
 # Basic  Python Programming Programs
-## List of  C Programs
+## List of  Python Programs
 1. Division of 2 numbers.
 2. To cheak given number is even or odd.
 3. Find the greatest number between 3 numbers.
+4. To check given number is palindrom or not.
 
