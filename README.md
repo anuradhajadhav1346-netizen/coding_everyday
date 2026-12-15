@@ -56,4 +56,4 @@ i want to do code every day..
 3. Find the greatest number between 3 numbers.
 4. To check given number is palindrom or not.
 5. read 2 numbers and display their sum, difference, product and division.
-
+6. Calculate the square and cube of given number.
