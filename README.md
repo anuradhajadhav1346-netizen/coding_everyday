@@ -58,3 +58,4 @@ i want to do code every day..
 5. read 2 numbers and display their sum, difference, product and division.
 6. Calculate the square and cube of given number.
 7. Calculate the factorial of given number.
+8. Display the multiplcation table of given number.
