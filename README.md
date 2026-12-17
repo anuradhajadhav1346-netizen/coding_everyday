@@ -57,4 +57,4 @@ i want to do code every day..
 4. To check given number is palindrom or not.
 5. read 2 numbers and display their sum, difference, product and division.
 6. Calculate the square and cube of given number.
-7. 
+7. Calculate the factorial of given number.
