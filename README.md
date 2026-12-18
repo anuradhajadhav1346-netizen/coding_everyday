@@ -59,3 +59,4 @@ i want to do code every day..
 6. Calculate the square and cube of given number.
 7. Calculate the factorial of given number.
 8. Display the multiplcation table of given number.
+9. Display count of digits of number and print reverse of a number and also check whether given number is pallindrom or not.
