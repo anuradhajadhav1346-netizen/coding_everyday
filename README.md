@@ -62,3 +62,4 @@ i want to do code every day..
 9. Display count of digits of number and print reverse of a number and also check whether given number is pallindrom or not.
 10. To check whether given number is Armstrong or not.
 11. Swap two variables without using third variable.
+12. Calculate Simple Interest from principle, rate and time.
