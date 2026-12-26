@@ -64,3 +64,4 @@ i want to do code every day..
 11. Swap two variables without using third variable.
 12. Calculate Simple Interest from principle, rate and time.
 13. Count vowels and consonates in the string.
+14. Count the words in a sentence.
