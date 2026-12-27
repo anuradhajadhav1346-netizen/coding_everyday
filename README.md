@@ -65,3 +65,4 @@ i want to do code every day..
 12. Calculate Simple Interest from principle, rate and time.
 13. Count vowels and consonates in the string.
 14. Count the words in a sentence.
+15. Calculate the sum and average of numeric values in list.
