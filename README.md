@@ -66,4 +66,4 @@ i want to do code every day..
 13. Count vowels and consonates in the string.
 14. Count the words in a sentence.
 15. Calculate the sum and average of numeric values in list.
-
+16. Remove duplicate values from a list while preserving their original order. 
