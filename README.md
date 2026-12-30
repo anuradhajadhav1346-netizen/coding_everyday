@@ -68,4 +68,4 @@ i want to do code every day..
 15. Calculate the sum and average of numeric values in list.
 16. Remove duplicate values from a list while preserving their original order.
 17. Sort the list in asending order without usong sort() or sorted(). 
-18.
+18. Combine the two lists in 1 list.
