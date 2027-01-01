@@ -70,4 +70,4 @@ i want to do code every day..
 17. Sort the list in asending order without usong sort() or sorted(). 
 18. Combine the two lists in 1 list.
 19. Count the uppercase letter, lowercase letter , digits and symbols in the given string.
-20. 
+20. Build the frequency count of elemnets in the list.
