@@ -71,3 +71,4 @@ i want to do code every day..
 18. Combine the two lists in 1 list.
 19. Count the uppercase letter, lowercase letter , digits and symbols in the given string.
 20. Build the frequency count of elemnets in the list.
+21. Find the missing number from sequence containing integer from 1 to N .
